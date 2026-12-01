@@ -10,7 +10,6 @@ struct liczby {
     int count;
 };
 
-// pytanie czy może stworzyć zmienna i zwrócić do niej pointer?
 int *odczytaj_input(int *lista_size) {
     FILE *plik = fopen("AOC_1/input.txt", "rb");
     if(plik == NULL) {
